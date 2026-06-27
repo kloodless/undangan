@@ -1,0 +1,144 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    background-color: #f8f9fa;
+}
+
+.font-aesthetic {
+    font-family: 'Great Vibes', cursive;
+}
+
+.warna-emas {
+    color: #bfa15f;
+}
+
+.text-gold-light {
+    color: #e5cb91;
+}
+
+.text-gold-dark {
+    color: #9a7e43;
+    font-weight: 600;
+}
+
+.tracking-widest {
+    letter-spacing: 3px;
+}
+
+.bg-gold {
+    background-color: #bfa15f !important;
+}
+
+/* BORDER PREMIUM */
+.border-gold {
+    border: 1px solid rgba(191, 161, 95, 0.3) !important;
+}
+
+.border-top-gold {
+    border-top: 4px solid #bfa15f !important;
+}
+
+/* GAYA COVER */
+#cover {
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1000') no-repeat center center;
+    background-size: cover;
+    transition: transform 1.2s cubic-bezier(0.77, 0, 0.175, 1), opacity 1.2s ease;
+}
+
+#cover.buka {
+    transform: translateY(-100vh);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.bg-blur-tamu {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* TOMBOL EMAS */
+.btn-gold {
+    background-color: #bfa15f;
+    color: white;
+    font-weight: 500;
+    border: none;
+    transition: all 0.3s ease;
+}
+.btn-gold:hover {
+    background-color: #a38446;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* KONTEN UTAMA */
+#konten-utama {
+    display: none;
+}
+
+.bg-mempelai {
+    background-color: #fdfcf9;
+}
+
+.bg-dark-elegant {
+    background-color: #111111;
+}
+
+.bg-blur {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.max-width-card {
+    max-width: 350px;
+}
+
+/* KELOPAK BUNGA GUGUR */
+.leaf-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.leaf {
+    position: absolute;
+    display: block;
+    width: 15px;
+    height: 15px;
+    background: rgba(242, 190, 205, 0.6);
+    border-radius: 0 15px;
+    animation: gugur 7s linear infinite;
+}
+
+@keyframes gugur {
+    0% { top: -10%; transform: translateX(0) rotate(0deg); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 0.8; }
+    100% { top: 110%; transform: translateX(100px) rotate(360deg); opacity: 0; }
+}
+
+/* ANIMASI SCROLL (FADE IN UP) */
+.elemen-animasi {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1.2s ease-out, transform 1.2s ease-out;
+}
+.elemen-animasi.muncul {
+    opacity: 1;
+    transform: translateY(0);
+}
